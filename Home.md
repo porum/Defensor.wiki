@@ -26,7 +26,7 @@ else return list.get(index)
 
 开发 `defensor` 属于灵光一现的想法，因为最近在反编译拼夕夕的时候，发现代码里充斥着 `NullPointerCrashHandler` 这个类，很明显这些代码是在编译期被插进去了，因为包名叫 `aop_defensor` 😂，觉得名字寓意很棒，就直接拿来用了。或者你可以理解这个项目是对拼夕夕 `aop_defensor` 这个模块增加了gradle plugin 的实现？因为逆向都算不上，拼夕夕的这个 gradle plugin 的代码我们并看不到。
 
-### defensor实现原理
+### defensor 实现原理
 
 |       Type\Example        |           Before            |                    After                    |
 | :-----------------------: | :-------------------------: | :-----------------------------------------: |
